@@ -45,7 +45,7 @@ python3 -m http.server 8080
 - フッター
 - `#changelog` の先頭に `.release` を追加（`latest` クラスを新しい方へ）
 
-`og.svg` と `sitemap.xml` の日付も必要なら更新します。
+`og.jpg` と `sitemap.xml` の日付も必要なら更新します。
 
 ## リンク
 
