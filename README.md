@@ -10,9 +10,9 @@
 
 ## ステータス
 
-GitHub リポジトリ `tidy-paste-lp`。Vercel 公開 URL は https://tidy-paste-lp.vercel.app/ （デプロイ後）。
+GitHub リポジトリ `tidy-paste-lp`。Vercel 公開 URL は https://tidy-paste-lp.vercel.app/ 。
 
-GA4 は **未設定**。公開前に専用プロパティを作り、`index.html` にその `G-` だけを入れる。会社HPの `G-774DT6CW0W` は使わない。正本: `01Google/運用_GA4サイト管理.md`。
+GA4 は専用 `G-N0FL2K0BH5`（会社HPの `G-774DT6CW0W` は使わない）。正本: `01Google/運用_GA4サイト管理.md`。
 
 ## ローカルで見る
 
@@ -29,7 +29,7 @@ python3 -m http.server 8080
 |------|-----|
 | GitHub リポジトリ | https://github.com/crossbeat461-a11y/tidy-paste-lp |
 | Vercel | https://tidy-paste-lp.vercel.app/ |
-| GA4 測定 ID | 未設定（専用プロパティ作成後に記入） |
+| GA4 測定 ID | `G-N0FL2K0BH5`（TidyPaste LP 専用。会社HPの `G-774DT6CW0W` は使わない） |
 | Search Console 確認ファイル | `google8a8913465dda62dd.html`（他 LP と同一トークン） |
 
 ## OG 画像
