@@ -91,12 +91,12 @@
           "name": "TidyPaste",
           "url": "https://tidy-paste-lp.vercel.app/",
           "image": "https://tidy-paste-lp.vercel.app/og.jpg",
-          "description": "Cleans text copied from Word, a web selection, or a PDF viewer, then pastes it as readable Markdown. Does not open office or PDF files.",
+          "description": "Cleans text copied from Word, a web selection, or a PDF viewer, then pastes it as readable Markdown. Keeps marker colors as six-color highlights. Does not open office or PDF files.",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "Obsidian",
           "softwareVersion": "1.1.0",
           "datePublished": "2026-09-02",
-          "dateModified": "2026-09-02",
+          "dateModified": "2026-10-06",
           "isAccessibleForFree": true,
           "license": "https://github.com/crossbeat461-a11y/tidy-paste/blob/main/LICENSE",
           "downloadUrl": "https://github.com/crossbeat461-a11y/tidy-paste/releases/latest",
@@ -114,7 +114,7 @@
               "name": "TidyPaste は何をするツールですか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Word・ブラウザ・PDF ビューアで自分で選んでコピーした文を、読める Markdown としてノートに貼ります。太字の途切れ、字間、余分な空行、追跡 URL、PDF の行ごとの改行を直します。"
+                "text": "Word・ブラウザ・PDF ビューアで自分で選んでコピーした文を、読める Markdown としてノートに貼ります。太字の途切れ、字間、余分な空行、追跡 URL、PDF の行ごとの改行を直します。Word やウェブのマーカーの色も残します。"
               }
             },
             {
@@ -1098,15 +1098,15 @@ This line is hard-wrapped from a PDF.</div>
                     <span class="icon">🖋</span>
                     <h3 class="lang-ja">Word</h3>
                     <h3 class="lang-en">Word</h3>
-                    <p class="lang-ja">太字の途切れ、字間、全角スペース、余分な空行を直します。</p>
-                    <p class="lang-en">Fixes broken bold, letter-spacing, fullwidth spaces, and extra blank lines.</p>
+                    <p class="lang-ja">太字の途切れ、字間、全角スペース、余分な空行を直します。マーカーの色は6色のハイライトとして残します。</p>
+                    <p class="lang-en">Fixes broken bold, letter-spacing, fullwidth spaces, and extra blank lines. Marker colors stay as six-color highlights.</p>
                 </article>
                 <article class="feature-card">
                     <span class="icon">🌐</span>
                     <h3 class="lang-ja">ウェブの選択</h3>
                     <h3 class="lang-en">Web selection</h3>
-                    <p class="lang-ja">見出し・リスト・リンクを残します。追跡 URL と画像は入れません。</p>
-                    <p class="lang-en">Keeps headings, lists, and links. Drops tracking URLs and images.</p>
+                    <p class="lang-ja">見出し・リスト・リンクとマーカーの色を残します。追跡 URL と画像は入れません。</p>
+                    <p class="lang-en">Keeps headings, lists, links, and marker colors. Drops tracking URLs and images.</p>
                 </article>
                 <article class="feature-card">
                     <span class="icon">📕</span>
@@ -1156,12 +1156,14 @@ This line is hard-wrapped from a PDF.</div>
                     <ul class="lang-ja">
                         <li>コピーした文字を Markdown として整える</li>
                         <li>見出し・リスト・リンクを残す（通常の貼り付け）</li>
+                        <li>Word やウェブのマーカーの色を6色ハイライトとして残す</li>
                         <li>追跡クエリ（<code>utm_</code> / <code>fbclid</code> など）を外す</li>
                         <li>PDF のハードラップを段落に戻す</li>
                     </ul>
                     <ul class="lang-en">
                         <li>Clean copied text into readable Markdown</li>
                         <li>Keep headings, lists, and links on a regular paste</li>
+                        <li>Keep marker colors as six-color highlights</li>
                         <li>Strip tracking query parameters (<code>utm_</code> / <code>fbclid</code>)</li>
                         <li>Unwrap PDF hard line breaks into paragraphs</li>
                     </ul>
