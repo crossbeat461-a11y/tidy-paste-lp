@@ -1,6 +1,6 @@
 # TidyPaste — Landing Page
 
-**TidyPaste**（v1.0.0）の公式ランディングページです。
+**TidyPaste**（v1.1.0）の公式ランディングページです。
 
 - Word・ウェブの選択・PDF ビューアからコピーした文を、読める Markdown として貼る
 - `.doc` / `.docx` / `.pdf` は開かない。ページ全体の Clipper でもない

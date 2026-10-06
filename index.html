@@ -38,7 +38,7 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TidyPaste v1.0.0 | Word・ウェブ・PDF のコピーを、読める Markdown で貼る</title>
+    <title>TidyPaste v1.1.0 | Word・ウェブ・PDF のコピーを、読める Markdown で貼る</title>
     <meta name="description" content="TidyPaste は、Word・ウェブの選択・PDF ビューアからコピーした文を読める Markdown として貼るプラグインです。.doc / .docx / .pdf は開きません。ページ全体の Clipper でもありません。無料・MIT・オフライン。">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="K-Tech Studio">
@@ -50,7 +50,7 @@
     <link rel="sitemap" type="application/xml" href="https://tidy-paste-lp.vercel.app/sitemap.xml">
     <meta property="og:site_name" content="K-Tech Studio">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="TidyPaste v1.0.0 | Paste as readable Markdown">
+    <meta property="og:title" content="TidyPaste v1.1.0 | Paste as readable Markdown">
     <meta property="og:description" content="Clean text copied from Word, a web selection, or a PDF viewer, then paste it as readable Markdown. Does not open office or PDF files. Not a web clipper. Free &amp; MIT.">
     <meta property="og:url" content="https://tidy-paste-lp.vercel.app/">
     <meta property="og:image" content="https://tidy-paste-lp.vercel.app/og.jpg">
@@ -62,7 +62,7 @@
     <meta property="og:locale:alternate" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@K_Tech_Dev">
-    <meta name="twitter:title" content="TidyPaste v1.0.0 | Paste as readable Markdown">
+    <meta name="twitter:title" content="TidyPaste v1.1.0 | Paste as readable Markdown">
     <meta name="twitter:description" content="Clean text copied from Word, a web selection, or a PDF viewer. Not a clipper. Free &amp; MIT.">
     <meta name="twitter:image" content="https://tidy-paste-lp.vercel.app/og.jpg">
     <meta name="twitter:image:alt" content="TidyPaste — paste from Word, the web, or a PDF as readable Markdown.">
@@ -94,7 +94,7 @@
           "description": "Cleans text copied from Word, a web selection, or a PDF viewer, then pastes it as readable Markdown. Does not open office or PDF files.",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "Obsidian",
-          "softwareVersion": "1.0.0",
+          "softwareVersion": "1.1.0",
           "datePublished": "2026-09-02",
           "dateModified": "2026-09-02",
           "isAccessibleForFree": true,
@@ -908,7 +908,7 @@
         <div class="container">
             <div class="plugin-badge-row">
                 <span class="badge badge-obsidian">K-Tech Studio</span>
-                <span class="badge badge-version" id="version-badge">v1.0.0</span>
+                <span class="badge badge-version" id="version-badge">v1.1.0</span>
                 <span class="badge badge-guard">
                     <span class="lang-ja">完全オフライン</span>
                     <span class="lang-en">Fully offline</span>
@@ -921,8 +921,8 @@
                 <span class="lang-en">Paste copied text as <span class="purple">readable Markdown</span></span>
             </h1>
 
-            <p class="lead lang-ja">TidyPaste は、Word・ブラウザ・PDF ビューアで自分で選んでコピーした文を、ノートへ貼るときに整えます。太字の途切れ、字間、余分な空行、追跡 URL、PDF の行ごとの改行を直します。ファイルは開きません。ページ全体の Clipper でもありません。無料（MIT）。</p>
-            <p class="lead lang-en">TidyPaste cleans text you copy yourself from Word, a browser, or a PDF viewer, then pastes it as readable Markdown. It fixes broken bold, letter-spacing, extra blank lines, tracking URLs, and PDF hard wraps. It does not open files and is not a web clipper. Free &amp; MIT.</p>
+            <p class="lead lang-ja">TidyPaste は、Word・ブラウザ・PDF ビューアで自分で選んでコピーした文を、ノートへ貼るときに整えます。太字の途切れ、字間、余分な空行、追跡 URL、PDF の行ごとの改行を直します。Word やウェブのマーカーの色も、6色のハイライトとして残します。ファイルは開きません。ページ全体の Clipper でもありません。無料（MIT）。</p>
+            <p class="lead lang-en">TidyPaste cleans text you copy yourself from Word, a browser, or a PDF viewer, then pastes it as readable Markdown. It fixes broken bold, letter-spacing, extra blank lines, tracking URLs, and PDF hard wraps. Marker colors from Word or the web stay as six-color highlights. It does not open files and is not a web clipper. Free &amp; MIT.</p>
 
             <div class="hero-cta">
                 <a href="https://obsidian.md/plugins?id=tidy-paste" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -1275,7 +1275,19 @@ This line is hard-wrapped from a PDF.</div>
 
             <div class="changelog">
                 <div class="release">
-                    <span class="release-tag latest">v1.0.0</span>
+                    <span class="release-tag latest">v1.1.0</span>
+                    <div class="release-body">
+                        <span class="release-date">2026.10.06</span>
+                        <h3>
+                            <span class="lang-ja">マーカーの色を残す</span>
+                            <span class="lang-en">Keep marker colors</span>
+                        </h3>
+                        <p class="lang-ja">Word とウェブの選択にあるマーカーの色を、6色の Markdown ハイライトとして残します。マーカーのない Word の貼り付けは、これまでどおりです。</p>
+                        <p class="lang-en">Marker colors from Word and a web selection stay as Markdown highlights in one of six colors. Word paste without markers is unchanged.</p>
+                    </div>
+                </div>
+                <div class="release">
+                    <span class="release-tag">v1.0.0</span>
                     <div class="release-body">
                         <span class="release-date">2026.09.02</span>
                         <h3>
@@ -1314,7 +1326,7 @@ This line is hard-wrapped from a PDF.</div>
                 <a href="https://buymeacoffee.com/k_tech_studio" target="_blank" rel="noopener noreferrer">☕ Buy Me a Coffee</a>
                 <a href="https://k-tech-lab.vercel.app/" target="_blank" rel="noopener noreferrer">K-Tech Studio</a>
             </div>
-            <p class="footer-copy">TidyPaste v1.0.0 · MIT · &copy; 2026 K-Tech Studio. Stay curious.</p>
+            <p class="footer-copy">TidyPaste v1.1.0 · MIT · &copy; 2026 K-Tech Studio. Stay curious.</p>
             <div class="footer-meta">
                 <button type="button" onclick="togglePolicy()" class="btn-inline-text">About this site</button>
             </div>
