@@ -52,5 +52,5 @@ python3 -m http.server 8080
 - プラグイン本体: https://github.com/crossbeat461-a11y/tidy-paste
 - Community plugins: https://obsidian.md/plugins?id=tidy-paste
 - Releases: https://github.com/crossbeat461-a11y/tidy-paste/releases/latest
-- K-Tech Studio: https://k-tech-lab.vercel.app/
+- K-Tech Lab: https://k-techlab.com/
 - Buy Me a Coffee: https://buymeacoffee.com/k_tech_studio

@@ -20,7 +20,7 @@
     <rect x="28" y="98" width="60" height="8" rx="4" fill="#a78bfa"/>
     <rect x="28" y="118" width="40" height="8" rx="4" fill="#c4b5fd"/>
   </g>
-  <text x="300" y="250" fill="#e9d5ff" font-family="Inter, Noto Sans JP, sans-serif" font-size="28" font-weight="700">K-Tech Studio</text>
+  <text x="300" y="250" fill="#e9d5ff" font-family="Inter, Noto Sans JP, sans-serif" font-size="28" font-weight="700">K-Tech Lab</text>
   <text x="300" y="330" fill="#ffffff" font-family="Inter, Noto Sans JP, sans-serif" font-size="60" font-weight="800">TidyPaste</text>
   <text x="300" y="400" fill="#c4b5fd" font-family="Inter, Noto Sans JP, sans-serif" font-size="30">Paste from Word, the web, or a PDF  as readable Markdown.</text>
   <text x="300" y="470" fill="#94a3b8" font-family="Inter, Noto Sans JP, sans-serif" font-size="24">v1.1.0 · MIT · offline · not a clipper</text>
